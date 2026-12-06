@@ -1,0 +1,11 @@
+<?php
+// Salin file ini menjadi config.local.php, lalu isi kredensial milik merchant Anda.
+// Jangan unggah config.local.php ke Git/public repository.
+define('DB_HOST', '127.0.0.1');
+define('DB_NAME', 'sayfiddinovna_sport');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+
+define('MIDTRANS_IS_PRODUCTION', false); // false = Sandbox, true = Production
+define('MIDTRANS_CLIENT_KEY', 'ISI_CLIENT_KEY_DARI_DASHBOARD_MIDTRANS');
+define('MIDTRANS_SERVER_KEY', 'ISI_SERVER_KEY_DARI_DASHBOARD_MIDTRANS');
